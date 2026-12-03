@@ -372,7 +372,7 @@ In the card, **Like** tells Last.fm to find more in that direction and **Skip** 
 
 ### Maintainerr *(optional)*
 
-[Maintainerr](https://github.com/jorenn92/Maintainerr) cleans up your library by rules — "delete a movie 30 days after everyone has watched it", and so on. Connecting it does two things: it gives the card a full Maintainerr panel, and it puts a **countdown badge on every title queued for deletion**, everywhere in the card. That second part is the real gain — you see what is about to disappear while browsing, not only when you go looking.
+[Maintainerr](https://github.com/Maintainerr/Maintainerr) cleans up your library by rules — "delete a movie 30 days after everyone has watched it", and so on. Connecting it does two things: it gives the card a full Maintainerr panel, and it puts a **countdown badge on every title queued for deletion**, everywhere in the card. That second part is the real gain — you see what is about to disappear while browsing, not only when you go looking.
 
 Maintainerr has no authentication, so only the address is needed.
 
